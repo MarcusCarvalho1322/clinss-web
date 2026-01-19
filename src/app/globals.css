@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: var(--font-inter);
+
+  /* Brand Colors - Updated to Darker Palette */
+  --color-navy: #020617;
+  /* Rich Black / Deepest Navy */
+  --color-navy-light: #0f172a;
+  /* Slate 900 */
+  --color-navy-dark: #000000;
+
+  --color-white: #FFFFFF;
+  --color-white-ice: #F4F7FB;
+
+  --color-green-tech: #00B45A;
+  --color-green-light: #00D66B;
+
+  --color-yellow-tech: #FFC400;
+  --color-yellow-light: #FFD133;
+
+  /* Custom Utilities */
+  --background-image-hero-gradient: linear-gradient(135deg, var(--color-navy) 0%, var(--color-navy-light) 100%);
+  --background-image-radial-gradient: radial-gradient(var(--tw-gradient-stops));
+
+  --shadow-tech: 0 4px 14px 0 rgba(0, 180, 90, 0.39);
+  --shadow-card: 0 10px 30px -10px rgba(2, 6, 23, 0.5);
+}
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 244, 247, 251;
+  --background-end-rgb: 255, 255, 255;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--color-navy);
+  background: var(--color-white-ice);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  font-family: var(--font-inter), sans-serif;
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
