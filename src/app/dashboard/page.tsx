@@ -1,6 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Activity, Clock, FileCheck, ArrowRight } from "lucide-react";
+import { Activity, Clock, FileCheck, ArrowRight, FileText } from "lucide-react";
 
 export default function DashboardPage() {
     return (
