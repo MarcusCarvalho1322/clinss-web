@@ -1,7 +1,6 @@
 import * as React from "react"
-import { Slot } from "@radix-ui/react-slot" // Wait, I didn't install radix-ui/react-slot. I'll stick to standard button prop without Slot for now or use simple polymorphism if needed. Actually simpler is better for now. 
+import * as React from "react"
 import { cn } from "@/lib/utils"
-
 // Removing Slot dependency to keep it simple unless I install it. 
 // Standard button is fine.
 
